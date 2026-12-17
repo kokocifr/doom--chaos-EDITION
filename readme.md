@@ -119,3 +119,4 @@ idk
                     idk
                      idk
                       idk
+                      oh right also a bit of horror, some features dont work :/
